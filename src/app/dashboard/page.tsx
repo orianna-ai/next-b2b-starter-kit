@@ -18,6 +18,30 @@ export default async function DashboardPage() {
       </Box>
       <DashboardContainer>
         <Text>Use this area to build your dashboard.</Text>
+        <Flex gap="3" mt="4" wrap="wrap">
+          <Box p="4" flexGrow="1" minWidth="220px">
+            <Text size="2" color="gray">
+              Seat usage
+            </Text>
+            <Heading size="5" mt="1">
+              8 of 10 seats used
+            </Heading>
+            <Text as="p" color="gray" mt="1">
+              Invite two more teammates before upgrading.
+            </Text>
+          </Box>
+          <Box p="4" flexGrow="1" minWidth="220px">
+            <Text size="2" color="gray">
+              Security posture
+            </Text>
+            <Heading size="5" mt="1">
+              SSO enforcement ready
+            </Heading>
+            <Text as="p" color="gray" mt="1">
+              Admins can require SSO for every workspace member.
+            </Text>
+          </Box>
+        </Flex>
       </DashboardContainer>
     </Flex>
   );
