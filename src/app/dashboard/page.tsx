@@ -18,6 +18,21 @@ export default async function DashboardPage() {
       </Box>
       <DashboardContainer>
         <Text>Use this area to build your dashboard.</Text>
+        <Box
+          data-testid="softlight-workos-dashboard-review-panel"
+          mt="4"
+          p="4"
+          style={{
+            border: '1px solid var(--gray-6)',
+            borderRadius: '12px',
+            background: 'var(--gray-2)',
+          }}
+        >
+          <Text weight="bold">WorkOS dashboard review panel</Text>
+          <Text as="p" color="gray" mt="1">
+            Softlight should capture this protected admin dashboard surface.
+          </Text>
+        </Box>
       </DashboardContainer>
     </Flex>
   );
